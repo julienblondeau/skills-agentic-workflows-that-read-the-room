@@ -17,7 +17,7 @@ Mona's website focuses on practical GitHub guidance backed by official reference
 
 ## Recent updates worth watching
 
-Updated 2026-11-18.
+Updated 2026-11-29.
 
 ### GitHub Blog
 
@@ -25,6 +25,7 @@ Updated 2026-11-18.
 - [Build once, run on any agent: a practical guide to agent skills](https://github.blog/ai-and-ml/github-copilot/build-once-run-on-any-agent-a-practical-guide-to-agent-skills/): how to package reusable skills for your agents. (Source: GitHub Blog)
 - [Building the Agent Host Protocol for sessions that continue across devices](https://github.blog/engineering/engineering-principles/building-the-agent-host-protocol-for-sessions-that-continue-across-devices/): how agent sessions can follow you between devices. (Source: GitHub Blog)
 - [How to continue a GitHub Copilot app session in VS Code](https://github.blog/ai-and-ml/github-copilot/how-to-continue-a-github-copilot-app-session-in-vs-code/): pick up a Copilot session in your editor. (Source: GitHub Blog)
+- [How 3 Java champions are using GitHub Copilot for increased productivity](https://github.blog/ai-and-ml/github-copilot/how-3-java-champions-are-using-github-copilot-for-increased-productivity/): real-world Copilot habits from experienced developers. (Source: GitHub Blog)
 
 ### GitHub Changelog
 
@@ -34,7 +35,12 @@ Updated 2026-11-18.
 - [OpenAI's GPT-6.2 Astra and GPT-6.2 Sol now available](https://github.blog/changelog/2026-11-17-openais-gpt-6-2-astra-and-gpt-6-2-sol-now-available): new model choices in GitHub Copilot. (Source: GitHub Changelog)
 - [MAI Code 2 and MAI Code 2 Flash in GitHub Copilot](https://github.blog/changelog/2026-11-17-mai-code-2-and-mai-code-2-flash-in-github-copilot) (Source: GitHub Changelog)
 - [GitHub Copilot Evals is now in public preview](https://github.blog/changelog/2026-11-17-github-copilot-evals-is-now-in-public-preview) (Source: GitHub Changelog)
+- [Customize GitHub Copilot for your team](https://github.blog/changelog/2026-11-18-customize-github-copilot-for-your-team): shape Copilot to your team's conventions. (Source: GitHub Changelog)
+- [Wait for pull request events with GitHub CLI](https://github.blog/changelog/2026-11-18-wait-for-pull-request-events-with-github-cli): script around PR activity from the terminal. (Source: GitHub Changelog)
+- [New pull request overview page in public preview](https://github.blog/changelog/2026-11-05-new-pull-request-overview-page-in-public-preview): a faster way to scan a PR (improved on 2026-11-19). (Source: GitHub Changelog)
+- [Issue statuses and repository boards are in public preview](https://github.blog/changelog/2026-11-23-issue-statuses-and-repository-boards-are-in-public-preview): track issue progress right in the repository. (Source: GitHub Changelog)
+- [More predictable notifications on GitHub.com](https://github.blog/changelog/2026-11-24-more-predictable-notifications-on-github-com) (Source: GitHub Changelog)
 
 ### Awesome Copilot workflows
 
-Sample agentic workflows you can learn from, such as `daily-issues-report`, `weekly-comment-sync`, and `relevance-check`, plus repository health examples like `ospo-org-health` and `ospo-stale-repos`, in the [workflows collection](https://github.com/github/awesome-copilot/tree/main/workflows). (Source: Awesome Copilot)
+Sample agentic workflows you can learn from, such as `daily-issues-report`, `weekly-comment-sync`, `relevance-check`, and `relevance-summary`, plus repository health examples like `ospo-org-health`, `ospo-stale-repos`, `ospo-contributors-report`, and `ospo-release-compliance-checker`, in the [workflows collection](https://github.com/github/awesome-copilot/tree/main/workflows). (Source: Awesome Copilot)
