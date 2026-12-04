@@ -17,7 +17,7 @@ Mona's website focuses on practical GitHub guidance backed by official reference
 
 ## Recent updates worth watching
 
-Updated 2026-11-18.
+Updated 2026-12-04.
 
 ### GitHub Blog
 
@@ -28,12 +28,12 @@ Updated 2026-11-18.
 
 ### GitHub Changelog
 
-- [Copilot code review: Adaptive effort, secret detection, and more](https://github.blog/changelog/2026-11-17-copilot-code-review-adaptive-effort-secret-detection-and-more) (Source: GitHub Changelog)
-- [Track Copilot code review outcomes in Repository insights](https://github.blog/changelog/2026-11-17-track-copilot-code-review-outcomes-in-repository-insights) (Source: GitHub Changelog)
-- [GitHub Copilot CLI adds Microsoft Entra sign-in as a preview](https://github.blog/changelog/2026-11-17-github-copilot-cli-adds-microsoft-entra-sign-in-as-a-preview) (Source: GitHub Changelog)
-- [OpenAI's GPT-6.2 Astra and GPT-6.2 Sol now available](https://github.blog/changelog/2026-11-17-openais-gpt-6-2-astra-and-gpt-6-2-sol-now-available): new model choices in GitHub Copilot. (Source: GitHub Changelog)
-- [MAI Code 2 and MAI Code 2 Flash in GitHub Copilot](https://github.blog/changelog/2026-11-17-mai-code-2-and-mai-code-2-flash-in-github-copilot) (Source: GitHub Changelog)
-- [GitHub Copilot Evals is now in public preview](https://github.blog/changelog/2026-11-17-github-copilot-evals-is-now-in-public-preview) (Source: GitHub Changelog)
+- [Copilot code review dependency scans](https://github.blog/changelog/2026-12-03-copilot-code-review-dependency-scans/): vulnerable dependencies get flagged during Copilot code review. (Source: GitHub Changelog)
+- [Focused issue timeline in public preview](https://github.blog/changelog/2026-12-03-focused-issue-timeline-in-public-preview/): a quieter issue timeline so key events are easier to follow. (Source: GitHub Changelog)
+- [GitHub Copilot server-to-server authentication is now generally available](https://github.blog/changelog/2026-12-03-github-copilot-server-to-server-authentication-is-now-generally-available/) (Source: GitHub Changelog)
+- [GitHub Actions will block pull_request_target by default in affected public repos](https://github.blog/changelog/2026-12-02-github-actions-will-block-pull-request-target-by-default-in-affected-public-repo/): worth checking your workflow triggers. (Source: GitHub Changelog)
+- [A rebuilt command palette is now generally available](https://github.blog/changelog/2026-12-01-a-rebuilt-command-palette-is-now-generally-available/): navigate GitHub faster from the keyboard. (Source: GitHub Changelog)
+- [SHA-256 Git repositories are now in public preview](https://github.blog/changelog/2026-12-03-sha-256-git-repositories-are-now-in-public-preview/) (Source: GitHub Changelog)
 
 ### Awesome Copilot workflows
 
