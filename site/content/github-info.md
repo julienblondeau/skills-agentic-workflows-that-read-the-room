@@ -17,7 +17,7 @@ Mona's website focuses on practical GitHub guidance backed by official reference
 
 ## Recent updates worth watching
 
-Updated 2026-11-18.
+Updated 2026-12-05.
 
 ### GitHub Blog
 
@@ -28,13 +28,14 @@ Updated 2026-11-18.
 
 ### GitHub Changelog
 
-- [Copilot code review: Adaptive effort, secret detection, and more](https://github.blog/changelog/2026-11-17-copilot-code-review-adaptive-effort-secret-detection-and-more) (Source: GitHub Changelog)
-- [Track Copilot code review outcomes in Repository insights](https://github.blog/changelog/2026-11-17-track-copilot-code-review-outcomes-in-repository-insights) (Source: GitHub Changelog)
-- [GitHub Copilot CLI adds Microsoft Entra sign-in as a preview](https://github.blog/changelog/2026-11-17-github-copilot-cli-adds-microsoft-entra-sign-in-as-a-preview) (Source: GitHub Changelog)
-- [OpenAI's GPT-6.2 Astra and GPT-6.2 Sol now available](https://github.blog/changelog/2026-11-17-openais-gpt-6-2-astra-and-gpt-6-2-sol-now-available): new model choices in GitHub Copilot. (Source: GitHub Changelog)
-- [MAI Code 2 and MAI Code 2 Flash in GitHub Copilot](https://github.blog/changelog/2026-11-17-mai-code-2-and-mai-code-2-flash-in-github-copilot) (Source: GitHub Changelog)
-- [GitHub Copilot Evals is now in public preview](https://github.blog/changelog/2026-11-17-github-copilot-evals-is-now-in-public-preview) (Source: GitHub Changelog)
+- [A rebuilt command palette is now generally available](https://github.blog/changelog/2026-12-01-a-rebuilt-command-palette-is-now-generally-available): jump around GitHub faster from the keyboard. (Source: GitHub Changelog)
+- [GitHub Actions will block pull_request_target by default in affected public repositories](https://github.blog/changelog/2026-12-02-github-actions-will-block-pull-request-target-by-default-in-affected-public-repo): worth reviewing if your workflows use this trigger. (Source: GitHub Changelog)
+- [Copilot code review dependency scans](https://github.blog/changelog/2026-12-03-copilot-code-review-dependency-scans) (Source: GitHub Changelog)
+- [Focused issue timeline in public preview](https://github.blog/changelog/2026-12-03-focused-issue-timeline-in-public-preview): easier to follow what matters on an issue. (Source: GitHub Changelog)
+- [SHA-256 Git repositories are now in public preview](https://github.blog/changelog/2026-12-03-sha-256-git-repositories-are-now-in-public-preview) (Source: GitHub Changelog)
+- [Repository code coverage view is now in public preview](https://github.blog/changelog/2026-12-04-repository-code-coverage-view-is-now-in-public-preview) (Source: GitHub Changelog)
+- [GitHub Copilot in Visual Studio Code: November 2026 releases](https://github.blog/changelog/2026-12-04-github-copilot-in-visual-studio-code-november-2026-releases) (Source: GitHub Changelog)
 
 ### Awesome Copilot workflows
 
-Sample agentic workflows you can learn from, such as `daily-issues-report`, `weekly-comment-sync`, and `relevance-check`, plus repository health examples like `ospo-org-health` and `ospo-stale-repos`, in the [workflows collection](https://github.com/github/awesome-copilot/tree/main/workflows). (Source: Awesome Copilot)
+Sample agentic workflows you can learn from, such as `daily-issues-report`, `weekly-comment-sync`, `relevance-check`, and `relevance-summary`, plus repository health examples like `ospo-org-health`, `ospo-stale-repos`, `ospo-contributors-report`, and `ospo-release-compliance-checker`, in the [workflows collection](https://github.com/github/awesome-copilot/tree/main/workflows). (Source: Awesome Copilot)
