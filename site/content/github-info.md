@@ -17,23 +17,23 @@ Mona's website focuses on practical GitHub guidance backed by official reference
 
 ## Recent updates worth watching
 
-Updated 2026-11-18.
+Updated 2026-12-06.
 
 ### GitHub Blog
 
+- [How AI code generation works](https://github.blog/ai-and-ml/generative-ai/how-ai-code-generation-works/): a plain-language look at what happens behind Copilot suggestions. (Source: GitHub Blog)
+- [How we use GitHub to be more productive, collaborative, and secure](https://github.blog/engineering/how-we-use-github-to-be-more-productive-collaborative-and-secure/): how GitHub itself uses GitHub features day to day. (Source: GitHub Blog)
+- [Unlocking the power of unstructured data with RAG](https://github.blog/ai-and-ml/llms/unlocking-the-power-of-unstructured-data-with-rag/): how retrieval-augmented generation grounds AI answers in your own content. (Source: GitHub Blog)
 - [A developer's guide to agentic engineering](https://github.blog/ai-and-ml/github-copilot/beyond-code-generation-a-developers-guide-to-agentic-engineering/): a practical look at working with AI agents beyond code generation. (Source: GitHub Blog)
-- [Build once, run on any agent: a practical guide to agent skills](https://github.blog/ai-and-ml/github-copilot/build-once-run-on-any-agent-a-practical-guide-to-agent-skills/): how to package reusable skills for your agents. (Source: GitHub Blog)
-- [Building the Agent Host Protocol for sessions that continue across devices](https://github.blog/engineering/engineering-principles/building-the-agent-host-protocol-for-sessions-that-continue-across-devices/): how agent sessions can follow you between devices. (Source: GitHub Blog)
-- [How to continue a GitHub Copilot app session in VS Code](https://github.blog/ai-and-ml/github-copilot/how-to-continue-a-github-copilot-app-session-in-vs-code/): pick up a Copilot session in your editor. (Source: GitHub Blog)
 
 ### GitHub Changelog
 
-- [Copilot code review: Adaptive effort, secret detection, and more](https://github.blog/changelog/2026-11-17-copilot-code-review-adaptive-effort-secret-detection-and-more) (Source: GitHub Changelog)
-- [Track Copilot code review outcomes in Repository insights](https://github.blog/changelog/2026-11-17-track-copilot-code-review-outcomes-in-repository-insights) (Source: GitHub Changelog)
-- [GitHub Copilot CLI adds Microsoft Entra sign-in as a preview](https://github.blog/changelog/2026-11-17-github-copilot-cli-adds-microsoft-entra-sign-in-as-a-preview) (Source: GitHub Changelog)
-- [OpenAI's GPT-6.2 Astra and GPT-6.2 Sol now available](https://github.blog/changelog/2026-11-17-openais-gpt-6-2-astra-and-gpt-6-2-sol-now-available): new model choices in GitHub Copilot. (Source: GitHub Changelog)
-- [MAI Code 2 and MAI Code 2 Flash in GitHub Copilot](https://github.blog/changelog/2026-11-17-mai-code-2-and-mai-code-2-flash-in-github-copilot) (Source: GitHub Changelog)
-- [GitHub Copilot Evals is now in public preview](https://github.blog/changelog/2026-11-17-github-copilot-evals-is-now-in-public-preview) (Source: GitHub Changelog)
+- [A rebuilt command palette is now generally available](https://github.blog/changelog/2026-12-01-a-rebuilt-command-palette-is-now-generally-available/): jump around GitHub faster from the keyboard. (Source: GitHub Changelog)
+- [Issue statuses and repository boards are in public preview](https://github.blog/changelog/2026-11-23-issue-statuses-and-repository-boards-are-in-public-preview/) (Source: GitHub Changelog)
+- [Focused issue timeline in public preview](https://github.blog/changelog/2026-12-03-focused-issue-timeline-in-public-preview/) (Source: GitHub Changelog)
+- [Pull request overview page improvements](https://github.blog/changelog/2026-12-03-pull-request-overview-page-improvements-nov-16-30-public-preview/) (Source: GitHub Changelog)
+- [Copilot code review: dependency scans](https://github.blog/changelog/2026-12-03-copilot-code-review-dependency-scans/) (Source: GitHub Changelog)
+- [GitHub Actions will block pull_request_target by default in affected public repositories](https://github.blog/changelog/2026-12-02-github-actions-will-block-pull-request-target-by-default-in-affected-public-repo/): worth checking if your workflows use this trigger. (Source: GitHub Changelog)
 
 ### Awesome Copilot workflows
 
