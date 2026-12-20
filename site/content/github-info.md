@@ -17,24 +17,24 @@ Mona's website focuses on practical GitHub guidance backed by official reference
 
 ## Recent updates worth watching
 
-Updated 2026-11-18.
+Updated 2026-12-20.
 
 ### GitHub Blog
 
-- [A developer's guide to agentic engineering](https://github.blog/ai-and-ml/github-copilot/beyond-code-generation-a-developers-guide-to-agentic-engineering/): a practical look at working with AI agents beyond code generation. (Source: GitHub Blog)
-- [Build once, run on any agent: a practical guide to agent skills](https://github.blog/ai-and-ml/github-copilot/build-once-run-on-any-agent-a-practical-guide-to-agent-skills/): how to package reusable skills for your agents. (Source: GitHub Blog)
-- [Building the Agent Host Protocol for sessions that continue across devices](https://github.blog/engineering/engineering-principles/building-the-agent-host-protocol-for-sessions-that-continue-across-devices/): how agent sessions can follow you between devices. (Source: GitHub Blog)
-- [How to continue a GitHub Copilot app session in VS Code](https://github.blog/ai-and-ml/github-copilot/how-to-continue-a-github-copilot-app-session-in-vs-code/): pick up a Copilot session in your editor. (Source: GitHub Blog)
+- [Copilot Fusion: 1 among coding agents at one-third the cost](https://github.blog/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/): how Copilot Fusion compares with other coding agents on cost. (Source: GitHub Blog)
+- [How to use evals to make GitHub Copilot more effective](https://github.blog/ai-and-ml/github-copilot/how-to-use-evals-to-make-github-copilot-more-effective/): measure whether your Copilot setup is actually helping. (Source: GitHub Blog)
+- [More agents, fewer blind spots: inside GitHub Copilot code review](https://github.blog/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/): how multiple agents strengthen code review. (Source: GitHub Blog)
+- [How to choose the next safe step in application modernization](https://github.blog/ai-and-ml/github-copilot/how-to-choose-the-next-safe-step-in-application-modernization/): a practical approach to modernizing in small steps. (Source: GitHub Blog)
 
 ### GitHub Changelog
 
-- [Copilot code review: Adaptive effort, secret detection, and more](https://github.blog/changelog/2026-11-17-copilot-code-review-adaptive-effort-secret-detection-and-more) (Source: GitHub Changelog)
-- [Track Copilot code review outcomes in Repository insights](https://github.blog/changelog/2026-11-17-track-copilot-code-review-outcomes-in-repository-insights) (Source: GitHub Changelog)
-- [GitHub Copilot CLI adds Microsoft Entra sign-in as a preview](https://github.blog/changelog/2026-11-17-github-copilot-cli-adds-microsoft-entra-sign-in-as-a-preview) (Source: GitHub Changelog)
-- [OpenAI's GPT-6.2 Astra and GPT-6.2 Sol now available](https://github.blog/changelog/2026-11-17-openais-gpt-6-2-astra-and-gpt-6-2-sol-now-available): new model choices in GitHub Copilot. (Source: GitHub Changelog)
-- [MAI Code 2 and MAI Code 2 Flash in GitHub Copilot](https://github.blog/changelog/2026-11-17-mai-code-2-and-mai-code-2-flash-in-github-copilot) (Source: GitHub Changelog)
-- [GitHub Copilot Evals is now in public preview](https://github.blog/changelog/2026-11-17-github-copilot-evals-is-now-in-public-preview) (Source: GitHub Changelog)
+- [Sync your Copilot customizations to the cloud with dotfiles](https://github.blog/changelog/2026-12-17-sync-your-copilot-customizations-to-the-cloud-with-dotfiles/) (Source: GitHub Changelog)
+- [Pull request overview page improvements (public preview)](https://github.blog/changelog/2026-12-17-pull-request-overview-page-improvements-public-preview/) (Source: GitHub Changelog)
+- [List GitHub Code Quality findings with the GitHub MCP Server](https://github.blog/changelog/2026-12-17-list-github-code-quality-findings-with-the-github-mcp-server/) (Source: GitHub Changelog)
+- [GitHub Apps now trust Actions workflows as credentials](https://github.blog/changelog/2026-12-18-github-apps-now-trust-actions-workflows-as-credentials/) (Source: GitHub Changelog)
+- [Gemini Helium in GitHub Copilot](https://github.blog/changelog/2026-12-18-gemini-helium-in-github-copilot/): a new model choice in GitHub Copilot. (Source: GitHub Changelog)
+- [Standalone policy for Copilot in GitHub Mobile is GA](https://github.blog/changelog/2026-12-18-standalone-policy-for-copilot-in-github-mobile-ga/) (Source: GitHub Changelog)
 
 ### Awesome Copilot workflows
 
-Sample agentic workflows you can learn from, such as `daily-issues-report`, `weekly-comment-sync`, and `relevance-check`, plus repository health examples like `ospo-org-health` and `ospo-stale-repos`, in the [workflows collection](https://github.com/github/awesome-copilot/tree/main/workflows). (Source: Awesome Copilot)
+Sample agentic workflows you can learn from, such as `daily-issues-report`, `weekly-comment-sync`, `relevance-check`, and `relevance-summary`, plus repository health examples like `ospo-org-health`, `ospo-stale-repos`, `ospo-contributors-report`, and `ospo-release-compliance-checker`, in the [workflows collection](https://github.com/github/awesome-copilot/tree/main/workflows). (Source: Awesome Copilot)
