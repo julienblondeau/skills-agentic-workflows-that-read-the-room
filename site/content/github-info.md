@@ -17,23 +17,22 @@ Mona's website focuses on practical GitHub guidance backed by official reference
 
 ## Recent updates worth watching
 
-Updated 2026-11-18.
+Updated 2026-12-24.
 
 ### GitHub Blog
 
-- [A developer's guide to agentic engineering](https://github.blog/ai-and-ml/github-copilot/beyond-code-generation-a-developers-guide-to-agentic-engineering/): a practical look at working with AI agents beyond code generation. (Source: GitHub Blog)
-- [Build once, run on any agent: a practical guide to agent skills](https://github.blog/ai-and-ml/github-copilot/build-once-run-on-any-agent-a-practical-guide-to-agent-skills/): how to package reusable skills for your agents. (Source: GitHub Blog)
-- [Building the Agent Host Protocol for sessions that continue across devices](https://github.blog/engineering/engineering-principles/building-the-agent-host-protocol-for-sessions-that-continue-across-devices/): how agent sessions can follow you between devices. (Source: GitHub Blog)
-- [How to continue a GitHub Copilot app session in VS Code](https://github.blog/ai-and-ml/github-copilot/how-to-continue-a-github-copilot-app-session-in-vs-code/): pick up a Copilot session in your editor. (Source: GitHub Blog)
+- [These are the Copilot skills GitHub employees use every day](https://github.blog/ai-and-ml/github-copilot/these-are-the-copilot-skills-github-employees-use-every-day/): real examples to help you build your own skill. (Source: GitHub Blog)
+- [How to use evals to make GitHub Copilot more effective](https://github.blog/ai-and-ml/github-copilot/how-to-use-evals-to-make-github-copilot-more-effective/): test and improve your skills, step by step. (Source: GitHub Blog)
+- [Adding custom CodeQL queries to Code Scanning](https://github.blog/security/adding-custom-codeql-queries-to-code-scanning/): use advanced setup to catch bugs specific to your codebase. (Source: GitHub Blog)
+- [Highlights from Git 2.98](https://github.blog/open-source/git/highlights-from-git-2-98/): faster pushes to large repositories, plus what to know as Git 3.0 approaches. (Source: GitHub Blog)
 
 ### GitHub Changelog
 
-- [Copilot code review: Adaptive effort, secret detection, and more](https://github.blog/changelog/2026-11-17-copilot-code-review-adaptive-effort-secret-detection-and-more) (Source: GitHub Changelog)
-- [Track Copilot code review outcomes in Repository insights](https://github.blog/changelog/2026-11-17-track-copilot-code-review-outcomes-in-repository-insights) (Source: GitHub Changelog)
-- [GitHub Copilot CLI adds Microsoft Entra sign-in as a preview](https://github.blog/changelog/2026-11-17-github-copilot-cli-adds-microsoft-entra-sign-in-as-a-preview) (Source: GitHub Changelog)
-- [OpenAI's GPT-6.2 Astra and GPT-6.2 Sol now available](https://github.blog/changelog/2026-11-17-openais-gpt-6-2-astra-and-gpt-6-2-sol-now-available): new model choices in GitHub Copilot. (Source: GitHub Changelog)
-- [MAI Code 2 and MAI Code 2 Flash in GitHub Copilot](https://github.blog/changelog/2026-11-17-mai-code-2-and-mai-code-2-flash-in-github-copilot) (Source: GitHub Changelog)
-- [GitHub Copilot Evals is now in public preview](https://github.blog/changelog/2026-11-17-github-copilot-evals-is-now-in-public-preview) (Source: GitHub Changelog)
+- [Claude Opus 5.6 and Claude Sonnet 5.6 in GitHub Copilot](https://github.blog/changelog/2026-12-21-claude-opus-5-6-and-claude-sonnet-5-6-in-github-copilot/): new model choices, now generally available. (Source: GitHub Changelog)
+- [Issue timeline preview on by default and draft issue status](https://github.blog/changelog/2026-12-21-issue-timeline-preview-on-by-default-and-draft-issue-status/): a more focused issue timeline, rolling out over the coming week. (Source: GitHub Changelog)
+- [Code scanning webhook for completed SARIF uploads](https://github.blog/changelog/2026-12-21-new-webhook-event-for-sarif-processing-completion/): react when processing finishes instead of polling (public preview). (Source: GitHub Changelog)
+- [GitHub Apps now trust Actions workflows as credentials](https://github.blog/changelog/2026-12-18-github-apps-now-trust-actions-workflows-as-credentials/): use OIDC instead of storing app private keys (public preview). (Source: GitHub Changelog)
+- [GitHub Copilot models deprecated on December 18, 2026](https://github.blog/changelog/2026-12-18-github-copilot-models-deprecated-on-december-18-2026/): check that your workflows and integrations use supported models. (Source: GitHub Changelog)
 
 ### Awesome Copilot workflows
 
