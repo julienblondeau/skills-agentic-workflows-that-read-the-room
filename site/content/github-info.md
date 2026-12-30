@@ -17,23 +17,23 @@ Mona's website focuses on practical GitHub guidance backed by official reference
 
 ## Recent updates worth watching
 
-Updated 2026-11-18.
+Updated 2026-12-30.
 
 ### GitHub Blog
 
-- [A developer's guide to agentic engineering](https://github.blog/ai-and-ml/github-copilot/beyond-code-generation-a-developers-guide-to-agentic-engineering/): a practical look at working with AI agents beyond code generation. (Source: GitHub Blog)
-- [Build once, run on any agent: a practical guide to agent skills](https://github.blog/ai-and-ml/github-copilot/build-once-run-on-any-agent-a-practical-guide-to-agent-skills/): how to package reusable skills for your agents. (Source: GitHub Blog)
-- [Building the Agent Host Protocol for sessions that continue across devices](https://github.blog/engineering/engineering-principles/building-the-agent-host-protocol-for-sessions-that-continue-across-devices/): how agent sessions can follow you between devices. (Source: GitHub Blog)
-- [How to continue a GitHub Copilot app session in VS Code](https://github.blog/ai-and-ml/github-copilot/how-to-continue-a-github-copilot-app-session-in-vs-code/): pick up a Copilot session in your editor. (Source: GitHub Blog)
+- [These are the Copilot skills GitHub employees use every day](https://github.blog/ai-and-ml/github-copilot/these-are-the-copilot-skills-github-employees-use-every-day/): real examples, plus how to build your first skill in a `SKILL.md` file. (Source: GitHub Blog)
+- [How to use evals to make GitHub Copilot more effective](https://github.blog/ai-and-ml/github-copilot/how-to-use-evals-to-make-github-copilot-more-effective/): define what a good result looks like, then test and improve your skills. (Source: GitHub Blog)
+- [Secure your repository in two minutes with gh secure](https://github.blog/security/secure-your-repository-in-two-minutes-gh-secure/): a CLI extension that enables core security settings on public repositories; preview with `--dry-run`. (Source: GitHub Blog)
+- [Adding custom CodeQL queries to Code Scanning](https://github.blog/security/adding-custom-codeql-queries-to-code-scanning/): go beyond default setup to catch bugs specific to your codebase. (Source: GitHub Blog)
+- [Top blog posts of 2026](https://github.blog/ai-and-ml/generative-ai/coding-agents-automation-and-git-under-the-hood-top-blog-posts-of-2026/): a catch-up list on coding agents, automation, and Git. (Source: GitHub Blog)
 
 ### GitHub Changelog
 
-- [Copilot code review: Adaptive effort, secret detection, and more](https://github.blog/changelog/2026-11-17-copilot-code-review-adaptive-effort-secret-detection-and-more) (Source: GitHub Changelog)
-- [Track Copilot code review outcomes in Repository insights](https://github.blog/changelog/2026-11-17-track-copilot-code-review-outcomes-in-repository-insights) (Source: GitHub Changelog)
-- [GitHub Copilot CLI adds Microsoft Entra sign-in as a preview](https://github.blog/changelog/2026-11-17-github-copilot-cli-adds-microsoft-entra-sign-in-as-a-preview) (Source: GitHub Changelog)
-- [OpenAI's GPT-6.2 Astra and GPT-6.2 Sol now available](https://github.blog/changelog/2026-11-17-openais-gpt-6-2-astra-and-gpt-6-2-sol-now-available): new model choices in GitHub Copilot. (Source: GitHub Changelog)
-- [MAI Code 2 and MAI Code 2 Flash in GitHub Copilot](https://github.blog/changelog/2026-11-17-mai-code-2-and-mai-code-2-flash-in-github-copilot) (Source: GitHub Changelog)
-- [GitHub Copilot Evals is now in public preview](https://github.blog/changelog/2026-11-17-github-copilot-evals-is-now-in-public-preview) (Source: GitHub Changelog)
+- [Pull request Overview improvements (public preview)](https://github.blog/changelog/2026-12-17-pull-request-overview-page-improvements-public-preview/): rerun failed checks and dismiss reviews without leaving the overview. (Source: GitHub Changelog)
+- [Pull request artifacts (public preview)](https://github.blog/changelog/2026-12-15-pull-request-artifacts-public-preview/): attach Markdown or HTML evidence, such as screenshots or diagrams, to a pull request. (Source: GitHub Changelog)
+- [Customize Copilot in the cloud with dotfiles](https://github.blog/changelog/2026-12-17-sync-your-copilot-customizations-to-the-cloud-with-dotfiles/): bring personal skills, agents, and instructions to cloud sessions. (Source: GitHub Changelog)
+- [Issue timeline preview on by default](https://github.blog/changelog/2026-12-21-issue-timeline-preview-on-by-default-and-draft-issue-status/): easier-to-follow issue history, plus a Draft issue status in preview. (Source: GitHub Changelog)
+- [Copilot models deprecated on December 18](https://github.blog/changelog/2026-12-18-github-copilot-models-deprecated-on-december-18-2026/): check that your workflows and integrations use supported models. (Source: GitHub Changelog)
 
 ### Awesome Copilot workflows
 
