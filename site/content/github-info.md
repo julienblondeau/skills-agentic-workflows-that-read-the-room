@@ -17,23 +17,22 @@ Mona's website focuses on practical GitHub guidance backed by official reference
 
 ## Recent updates worth watching
 
-Updated 2026-11-18.
+Updated 2027-01-01.
 
 ### GitHub Blog
 
-- [A developer's guide to agentic engineering](https://github.blog/ai-and-ml/github-copilot/beyond-code-generation-a-developers-guide-to-agentic-engineering/): a practical look at working with AI agents beyond code generation. (Source: GitHub Blog)
-- [Build once, run on any agent: a practical guide to agent skills](https://github.blog/ai-and-ml/github-copilot/build-once-run-on-any-agent-a-practical-guide-to-agent-skills/): how to package reusable skills for your agents. (Source: GitHub Blog)
-- [Building the Agent Host Protocol for sessions that continue across devices](https://github.blog/engineering/engineering-principles/building-the-agent-host-protocol-for-sessions-that-continue-across-devices/): how agent sessions can follow you between devices. (Source: GitHub Blog)
-- [How to continue a GitHub Copilot app session in VS Code](https://github.blog/ai-and-ml/github-copilot/how-to-continue-a-github-copilot-app-session-in-vs-code/): pick up a Copilot session in your editor. (Source: GitHub Blog)
+- [These are the Copilot skills GitHub employees use every day](https://github.blog/ai-and-ml/github-copilot/these-are-the-copilot-skills-github-employees-use-every-day/): real workflows to borrow, and how to build your own skill. (Source: GitHub Blog)
+- [How to use evals to make GitHub Copilot more effective](https://github.blog/ai-and-ml/github-copilot/how-to-use-evals-to-make-github-copilot-more-effective/): a step-by-step guide to testing and improving your skills. (Source: GitHub Blog)
+- [Secure your repository in two minutes with gh secure](https://github.blog/security/secure-your-repository-in-two-minutes-gh-secure/): a free CLI extension that turns on core security settings for a public repository. (Source: GitHub Blog)
+- [How to choose the next safe step in application modernization](https://github.blog/ai-and-ml/github-copilot/how-to-choose-the-next-safe-step-in-application-modernization/): assess a legacy app and pick a bounded change. (Source: GitHub Blog)
 
 ### GitHub Changelog
 
-- [Copilot code review: Adaptive effort, secret detection, and more](https://github.blog/changelog/2026-11-17-copilot-code-review-adaptive-effort-secret-detection-and-more) (Source: GitHub Changelog)
-- [Track Copilot code review outcomes in Repository insights](https://github.blog/changelog/2026-11-17-track-copilot-code-review-outcomes-in-repository-insights) (Source: GitHub Changelog)
-- [GitHub Copilot CLI adds Microsoft Entra sign-in as a preview](https://github.blog/changelog/2026-11-17-github-copilot-cli-adds-microsoft-entra-sign-in-as-a-preview) (Source: GitHub Changelog)
-- [OpenAI's GPT-6.2 Astra and GPT-6.2 Sol now available](https://github.blog/changelog/2026-11-17-openais-gpt-6-2-astra-and-gpt-6-2-sol-now-available): new model choices in GitHub Copilot. (Source: GitHub Changelog)
-- [MAI Code 2 and MAI Code 2 Flash in GitHub Copilot](https://github.blog/changelog/2026-11-17-mai-code-2-and-mai-code-2-flash-in-github-copilot) (Source: GitHub Changelog)
-- [GitHub Copilot Evals is now in public preview](https://github.blog/changelog/2026-11-17-github-copilot-evals-is-now-in-public-preview) (Source: GitHub Changelog)
+- [Customize GitHub Copilot in the cloud with dotfiles](https://github.blog/changelog/2026-12-17-sync-your-copilot-customizations-to-the-cloud-with-dotfiles/): take your personal skills, agents, and instructions into cloud sessions. (Source: GitHub Changelog)
+- [Rerun checks and manage reviews from pull request Overview](https://github.blog/changelog/2026-12-17-pull-request-overview-page-improvements-public-preview/): retry failed checks and dismiss reviews in the public preview page. (Source: GitHub Changelog)
+- [GitHub CLI: Expiring tokens by default for new sign-ins](https://github.blog/changelog/2026-12-16-github-cli-expiring-tokens-by-default-for-new-logins-ga/): sign out and back in to switch existing credentials. (Source: GitHub Changelog)
+- [Secret scanning for GitHub Actions workflow logs](https://github.blog/changelog/2026-12-08-secret-scanning-alerts-for-github-actions-workflow-logs/): alerts for supported secrets in logs; rotate anything exposed. (Source: GitHub Changelog)
+- [pull_request_target enforcement](https://github.blog/changelog/2026-12-02-github-actions-will-block-pull-request-target-by-default-in-affected-public-repo/): blocked by default in affected public repositories, so check your fork workflows. (Source: GitHub Changelog)
 
 ### Awesome Copilot workflows
 
